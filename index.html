@@ -1,0 +1,153 @@
+<!doctype html><html lang="vi" translate="no"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Biology • Nuốt qua họng</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#041321;color:#eef9ff;font:16px Arial}main{max-width:1460px;margin:auto;padding:8px 14px}header,footer,nav{display:flex;gap:7px;align-items:center;flex-wrap:wrap}header img{width:41px}b{color:#76ead3}h1{font-size:20px;margin:0 auto 0 10px}button,select{border:1px solid #2d5369;background:#102b42;color:inherit;border-radius:9px;font:bold 14px Arial;padding:9px 13px;cursor:pointer}button:hover{border-color:#65edcf}.on{background:#69e9cd;color:#042932}nav{margin:8px 0}nav button{flex:1;min-width:112px}canvas{display:block;width:100%;height:min(46vw,calc(100dvh - 202px));min-height:340px;background:#091e31;border-radius:16px}footer{margin:9px 0}input{flex:1;accent-color:#60efd0;width:100px}small{display:block;font-weight:normal;margin-top:3px;font-size:.91em}a{color:#95e5dc}details{font-size:13px;color:#b1cddd;line-height:1.5}summary{cursor:pointer}body.big nav,body.big details{display:none}.big main>div{display:none}.big canvas{margin-top:6px;height:calc(100dvh - 122px)}@media(max-width:760px){main{padding:5px}header b{display:none}h1{font-size:15px;margin:0 auto}button,select{font-size:12px;padding:6px}nav button{min-width:28%}canvas,.big canvas{height:46vw;min-height:0}header img{width:30px}}
+nav button{min-width:100px} @media(max-width:760px){main{overflow-x:auto}canvas,.big canvas{width:100%;height:185vw}nav button{font-size:11px}}#cases button{flex:1}#cases button.on:last-child{background:#ffb28e;color:#421b16}#cases small{display:inline;margin-left:8px} canvas{height:min(46vw,calc(100dvh - 249px))} @media(max-width:760px){canvas{height:185vw}#cases small{display:block}} </style>
+<main><header><img src="data:image/webp;base64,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" alt="DTV"><b>Biology</b><h1 id="name"></h1><span id="lang"></span><button id="big"></button><button id="full">⛶</button></header>
+<div id="cases" style="display:flex;gap:8px;margin-top:6px"></div><nav id="tabs"></nav><canvas id="cv" width="1800" height="825" aria-label="Nuốt qua họng"></canvas>
+<footer><button id="play"></button><button id="reset">↺</button><button id="hold"></button><input id="seek" type="range" min="0" max="42" step=".01" aria-label="Thời gian"><span id="sec"></span><select id="speed" aria-label="Tốc độ"></select></footer><div style="text-align:center;color:#c3deee;font-size:14px">🟡 Viên thức ăn · Food bolus　 <span style="color:#7ae7ff">➜ Dòng khí · Airflow</span>　 Mô phỏng chậm · Slow motion</div><details><summary>Ghi chú · Notes</summary>Ho có thể tống dị vật ra nếu còn luồng khí. Mô hình minh họa một kết quả có thể xảy ra. Chế độ hóc mô tả dị vật bít cửa thanh quản, khác với thức ăn mắc trong thực quản. Không thử làm theo. Hình bên phải phóng to vùng thanh quản và cơ thắt thực quản trên. Hai dây thanh khép lại, thanh quản nâng lên và nắp thanh quản gập xuống giúp bảo vệ đường thở. Khi nuốt, thức ăn đi vòng qua lối vào thanh quản. Mặt cắt hai chiều minh họa đường đi phía sau thanh quản. Các pha có thể chồng lấn. Thời gian đã kéo dài để quan sát, không phản ánh thời gian sinh lí. Đoạn cuối chỉ minh họa phần đầu thực quản.<br>The inset magnifies the larynx and upper esophageal sphincter. This simplified side view uses slow motion and shows only the upper esophagus. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3549351/" target="_blank" rel="noopener">Physiology of deglutition · PMC</a> · <a href="https://www.ifrc.org/sites/default/files/2021-06/First-Aid-2016-Guidelines_EN.pdf#page=79">IFRC · Choking</a> · <a href="https://www.nwas.nhs.uk/services/emergency-advice/choking/">NHS</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8640837/">CHEST</a></details></main><script>
+const $=id=>document.getElementById(id),cv=$('cv'),c=cv.getContext('2d'),pi=Math.PI,R='#ff696b',B='#47c7ff',M='#72efd1',G='#ffda81',W='#f2faff',D='#091e31'
+let t=0,l=0,run=true,hold=false,big=false,last=0,video=false
+function tr(s){let [a,b]=s.split('|');return !b?a:l===1?a:l===2?b:a+'<small>'+b+'</small>'}
+function txt(s,x,y,k=17,col=W){c.font='bold '+k+'px Arial';c.fillStyle=col;c.textAlign='center';c.textBaseline='middle';c.fillText(s,x,y)}
+function label(s,x,y,k=17,col=W){let a=tr(s).replace('</small>','').split('<small>');a.forEach((v,i)=>txt(v,x,y+(i-(a.length-1)/2)*(k+3),i?k-1:k,i?'#c4dded':col))}
+function box(x,y,w,h,r,col){c.beginPath();c.roundRect(x,y,w,h,r);c.fillStyle=col;c.fill()}
+function oval(x,y,a,b,col){c.beginPath();c.ellipse(x,y,a,b,0,0,2*pi);c.fillStyle=col;c.fill()}
+function grad(x,y,X,Y,...v){let g=c.createLinearGradient(x,y,X,Y);v.forEach((z,i)=>g.addColorStop(i/(v.length-1),z));return g}
+function line(p,col,w){c.beginPath();p.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.strokeStyle=col;c.lineJoin=c.lineCap='round';c.lineWidth=w;c.stroke()}
+function arrow(x,y,a,col=W,k=7){c.save();c.translate(x,y);c.rotate(a);line([[-k,-k],[1,0],[-k,k]],D,6);line([[-k,-k],[1,0],[-k,k]],col,3);c.restore()}
+let risk=1
+const risks=['Large bite|Miếng to','Swallowing|Nuốt','Protection|Nắp gập xuống','Food remains|Thức ăn còn sót','Partial blockage|Tắc một phần','Cough|Ho bật ra','Hygiene|Vệ sinh']
+const danger=[
+['A large bite may be hard to swallow.|Miếng thức ăn to có thể khó nuốt.','This is an illustration. Do not try it.|Đây là tình huống minh họa. Không thử làm theo.'],
+['The tongue pushes food into the pharynx.|Lưỡi đẩy thức ăn về phía họng.','The soft palate rises.|Khẩu cái mềm nâng lên.'],
+['The epiglottis folds down during swallowing.|Khi nuốt, nắp thanh quản gập xuống.','The vocal folds close as the larynx rises.|Hai dây thanh khép lại khi thanh quản nâng lên.'],
+['Some food remains in the throat.|Một phần thức ăn còn vướng ở họng.','It slips toward the larynx as the airway reopens.|Khi đường thở mở lại, thức ăn trượt về cửa thanh quản.'],
+['A narrow gap still allows some air through.|Một khe hẹp vẫn cho phép khí đi qua.','Irritation triggers a protective cough.|Kích thích ở thanh quản gây phản xạ ho.'],
+['The vocal folds close briefly, then open rapidly.|Hai dây thanh khép ngắn rồi mở nhanh.','In this example, the air blast expels the food.|Trong ví dụ này, luồng khí mạnh đẩy thức ăn ra.'],
+['Coughing can spray saliva and bits of food.|Khi ho, giọt nước bọt và vụn thức ăn có thể bắn ra.','Cover with a tissue or elbow. Clean your hands.|Che miệng và mũi bằng khăn giấy hoặc khuỷu tay. Rửa tay.']]
+const emergency=['Complete blockage prevents effective coughing.|Khi tắc hoàn toàn, không thể ho hiệu quả.','Unable to breathe or speak? Call 115 in Vietnam now.|Không thở hay nói được? Gọi ngay 115 tại Việt Nam.']
+const stages=['Breathing|Hít vào','Tongue push|Lưỡi đẩy','Protection|Bảo vệ đường thở','Pharynx|Qua họng','Entry|Vào thực quản','Reopening|Thở trở lại','Peristalsis|Nhu động']
+const notes=[
+['Air passes through the nose and open glottis.|Không khí qua mũi và thanh môn đang mở.','The upper esophageal sphincter is closed.|Cơ thắt thực quản trên đang đóng.'],
+['The tongue presses against the palate.|Lưỡi áp lên vòm miệng.','It pushes the food bolus toward the pharynx.|Viên thức ăn được đẩy về phía họng.'],
+['The soft palate rises. Breathing pauses.|Khẩu cái mềm nâng lên. Hô hấp tạm dừng.','The larynx rises, the vocal folds close and the epiglottis folds down.|Thanh quản nâng lên, hai dây thanh khép lại, nắp thanh quản hạ xuống.'],
+['Pharyngeal muscles propel the bolus.|Các cơ họng co, đẩy viên thức ăn xuống.','The bolus passes behind the protected larynx.|Viên thức ăn đi phía sau thanh quản đã được bảo vệ.'],
+['The upper esophageal sphincter opens.|Cơ thắt thực quản trên mở.','The bolus enters the esophagus, behind the trachea.|Viên thức ăn đi vào thực quản ở phía sau khí quản.'],
+['The sphincter closes after the bolus passes.|Cơ thắt đóng lại sau khi viên thức ăn đi qua.','The larynx descends and breathing resumes.|Thanh quản hạ xuống và hô hấp trở lại.'],
+['A wave of muscle contraction follows the bolus.|Một làn sóng co cơ theo sau viên thức ăn.','Peristalsis moves the bolus toward the stomach.|Nhu động đẩy viên thức ăn về phía dạ dày.']]
+const {sin,cos,min,max}=Math
+function ease(a,b){let u=min(1,max(0,(t-a)/(b-a)));return u*u*(3-2*u)}
+function path(d,f,s,w=1.5){let p=new Path2D(d);if(f){c.fillStyle=f;c.fill(p)}if(s){c.strokeStyle=s;c.lineWidth=w;c.stroke(p)}}
+function tube(d,w,col,inside){path(d,null,'#9c414a',w+6);path(d,null,col,w);path(d,null,inside,w-13)}
+function draw(){
+let i=Math.min(6,Math.floor(t/6)),mobile=cv.height>cv.width
+let lift=ease(12,16)-ease(30.6,34.1),lid=ease(13.5,17.6)-ease(30.2,33.1),gl=ease(12.2,14.6)-ease(32,34),pal=ease(10,14)-ease(29.7,33),open=ease(22,25)-ease(29.3,31.5)
+let full=risk===2,cough=risk===1&&t>=30&&t<36,blast=cough&&t>=31.6
+if(risk){lift=ease(12,16)-ease(18,21);lid=ease(13,16)-ease(18,21);gl=ease(12,14)-ease(20,22)+(full?0:ease(30,30.7)-ease(31.1,31.6));open=ease(16,18)-ease(19,21);pal=ease(10,14)-ease(22,24)+(full?0:ease(28,30)-ease(35,36))}
+let x=307-15*lift,y=307-29*lift,tipX=x-12*cos(lid*1.72)+74*sin(lid*1.72),tipY=y-63*cos(lid*1.72)-4*lid
+let push=ease(6,13)-ease(18,24),bx=246+84*ease(6,13)+54*ease(13,20)+6*ease(20,24),by=177-7*ease(6,12)+24*ease(12,17)+98*ease(17,24)+103*ease(24,30)+26*ease(30,36)+127*ease(36,42)
+let fly=ease(31.6,34.6)
+if(risk){bx=245+113*ease(6,13)+22*ease(13,17)-(full?44:26)*ease(21,24);by=173+12*ease(6,13)+48*ease(13,18)+57*ease(21,24)
+if(!full){bx+=12*ease(31.6,32.4)-55*ease(32.4,33.2)-278*ease(33.2,34.6);by-=104*ease(31.6,32.95)+18*ease(32.95,33.6)-19*ease(33.6,34.6)}}
+let blocked=full&&t>=24,partial=risk===1&&t>=24&&t<30
+let breathing=t<12||(!risk&&t>=34)||(risk===1&&t>=36),sw=gl>.94
+function head(){
+c.lineCap='round';c.lineJoin='round'
+path('M201 6 Q183 32 177 55 L135 106 Q125 130 173 125 Q184 140 171 151 Q161 159 177 167 Q156 178 174 186 Q186 194 173 215 Q162 249 214 254 Q283 252 289 307 L295 490 H486 L490 6Z',grad(135,83,470,410,'#f4d1ae','#ffdaba','#ce8e81'),'#ba8171')
+for(let j=0;j<9;j++){let Y=90+j*44;box(438,Y,40,39,9,'#bb7f70');box(440,Y+2,35,34,8,'#efc897');line([[445,Y+31],[471,Y+31]],'#ffdcb8',3)}
+path('M150 115 C200 89 215 33 304 47 Q413 56 416 129 L414 320 L364 329 L309 303 L321 234 Q239 206 176 177 L178 158 Q230 137 308 145 L351 154 L349 111 Q305 95 248 114 L185 115Z','#853946','#cc6d69',4)
+path('M151 113 Q229 42 303 52 Q381 52 403 111 L406 188 L361 176 L355 106 Q293 91 235 107Z',grad(233,61,331,126,'#dd7e78','#873949'))
+for(let j=0;j<2;j++)path('M224 '+(89+j*14)+' q62 -43 103 -15 q10 12 -15 10 q-34 -8 -88 5','#e99a8b','#a4494e')
+path('M178 133 Q240 104 317 133 L321 151 Q244 134 178 161Z','#ffe1c3','#b9675a')
+box(181,147,15,17,5,'#fff5df');box(180,181,15,16,5,'#fff5df')
+let py=185-54*pal,px=352+59*pal
+path('M310 134 Q354 '+(132-9*pal)+' '+px+' '+py,null,'#ad4650',20)
+path('M310 134 Q354 '+(132-9*pal)+' '+px+' '+py,null,'#f49889',14)
+let liftT=24*push
+path('M191 189 C196 '+(180-liftT)+' 235 '+(202-49*push)+' 281 '+(195-43*push)+' Q326 '+(188-15*push)+' 325 228 Q319 267 299 279 Q255 251 205 223Z',grad(242,156,233,264,'#ffacaa','#e65d70','#9f3851'),'#953444',3)
+for(let k=0;k<7;k++)line([[211+k*12,208+3*k-liftT*.45],[223+k*12,222+4*k]],'#f18b8f',2)
+tube('M390 297 L390 490',54,'#ee8c78','#782e40')
+box(370,273,40,43,8,'#853946')
+let wave=by-42
+if(t>30&&wave>352&&wave<498)for(let d of [-1,1])oval(390+20*d,wave,17,18,'#ee997c')
+for(let d of [-1,1]){
+let xx=390+d*(17+18*open)
+oval(xx,339,17,22,'#a64254');oval(xx,338,14,19,'#ef987b')
+}
+tube('M'+(x+28)+' '+(y+1)+' Q332 390 335 490',54,'#8bbec4','#165674')
+for(let j=0;j<7;j++){let z=368+j*18;line([[309-3*lift,z],[316-3*lift,z]],'#d8f1e4',6);line([[352-3*lift,z],[358-3*lift,z]],'#d8f1e4',6)}
+path('M'+(x-7)+' '+(y-14)+' l3 53 17 12 1 -38Z','#87c0c7','#49799b')
+for(let d of [-1,1]){let xx=x+28+d*22;line([[xx,y+21],[x+28+d*(14*(1-gl)),y+27]],'#6a3347',12);line([[xx,y+21],[x+28+d*(14*(1-gl)),y+27]],'#ffe7d6',8)}
+if(lid>.92)box(x+1,y-28,56,25,1,'#853946')
+line([[x,y],[tipX,tipY]],'#712c33',17);line([[x,y],[tipX,tipY]],'#ffbe5e',12);oval(tipX,tipY,8,8,'#ffcd73')
+if(breathing){
+let pts=[[148,113],[205,95],[278,77],[337,81],[379,113],[382,184],[368,246],[335,299],[334,366],[335,478]]
+if(t>=34)pts.reverse()
+c.setLineDash([6,8]);c.lineDashOffset=-t*23;line(pts,'#7ae7ff',4);c.setLineDash([]);c.lineDashOffset=0
+for(let j of [1,4,7,8]){let [X,Y]=pts[j],[U,V]=pts[j+1];arrow((X+U)/2,(V+Y)/2,Math.atan2(V-Y,U-X),B,6)}}
+if(!risk&&t>18&&t<29)for(let k=0;k<2;k++)arrow(391,by-36-k*17,pi/2,G,5)
+if(partial||blast){
+let p=partial?[[385,201],[335,268],[328,300],[334,347],[335,466]]:[[335,464],[333,350],[329,290],[359,214],[319,172],[182,168],[72,158]]
+if(blast)path('M173 156 Q248 146 321 161 L330 185 Q244 175 171 184Z','#883846')
+c.setLineDash([7,7]);c.lineDashOffset=-t*(blast?95:27);line(p,B,blast?5:3);c.setLineDash([]);c.lineDashOffset=0
+for(let j=1;j<p.length;j++){let [a,b]=p[j-1],[q,r]=p[j];arrow((q+a)/2,(r+b)/2,Math.atan2(r-b,q-a),B,5)}
+}
+if(risk===1&&t>33.5){let f=ease(33.5,35.5);for(let j=0;j<13;j++)oval(161-f*(36+8*j),169+f*(42*sin(j*4)+12),2+j%3,2+j%3,j%3?'#79dfff':G)}
+if(risk===1&&t>34.6){by+=330*ease(34.6,36.4);bx-=80*ease(34.6,36.4)}let turn=risk?.8*sin(pi*ease(8,22)):ease(10,18)
+c.save();c.translate(bx,by);c.rotate(turn*1.57);if(risk){let size=full?1:1-.4*ease(15,19);c.scale(size*1.29,size*1.4)}
+let r=29-6*turn
+oval(0,0,r+1.8,15,'#61282b');oval(0,0,r,13.5,grad(0,-14,0,14,'#fff098','#ffac2f','#b35519'))
+for(let j=0;j<10;j++)oval(.73*r*sin(5*j),7*cos(7*j),1.8,1.2,'#fff9bd99')
+c.restore()
+if(blocked){c.beginPath();c.ellipse(336,290,41,23,0,0,2*pi);c.strokeStyle='#ff4d49';c.lineWidth=3;c.stroke();for(let d of [-1,1])line([[323,356+d*10],[345,356-d*10]],'#ff554d',6)}
+}
+c.setTransform(1,0,0,1,0,0);c.fillStyle='#051626';c.fillRect(0,0,cv.width,cv.height);let scale=cv.width/(mobile?600:1200);c.scale(scale,scale)
+box(0,0,593,550,18,D)
+c.save();c.beginPath();c.rect(5,6,580,485);c.clip();head();c.restore()
+function tag(s,X,Y,U,V,col=W,w=134,k=15){
+line([[X,Y],[U,V]],'#152637a6',3);line([[X,Y],[U,V]],'#eff6ed',1.3);oval(U,V,3,3,col);box(X-w/2,Y-22,w,44,9,'#092236f5');label(s,X,Y,k,col)}
+tag('Nasal cavity|Khoang mũi',82,42,268,77,B)
+tag('Tongue|Lưỡi',72,221,254,212,PINK)
+tag('Soft palate|Khẩu cái mềm',517,49,352+59*pal,185-54*pal,G)
+tag('Pharynx|Họng',519,202,397,208,W,118)
+tag('Epiglottis|Nắp thanh quản',119,301,tipX,tipY,G,156)
+tag('Larynx|Thanh quản',127,365,x+6,y+26,B)
+tag('Trachea|Khí quản',158,448,331,440,B)
+tag('Esophagus|Thực quản',515,446,390,450,PINK)
+label('To lungs|Tới phổi',267,519,16,B);label('To stomach|Tới dạ dày',444,519,16,G)
+c.save();c.translate(mobile?0:605,mobile?560:0)
+box(0,0,595,550,18,D)
+label(blocked?'Complete blockage|Tắc hoàn toàn':(risk===2?[...risks.slice(0,4),'Blocked|Tắc hoàn toàn']:risk?risks:stages)[i],297,30,21,blocked?R:G)
+c.save();box(13,61,332,294,14,'#102f42');c.clip();c.translate(14-255*1.82,61-217*1.82);c.scale(1.82,1.82);head();c.restore()
+function status(j,s,n,col){let Y=61+j*101;box(355,Y,230,93,12,'#143349');label(s,470,Y+24,16);label(n,470,Y+68,17,col)}
+status(0,'Breathing|Hô hấp',partial?'Limited airflow|Khí qua khe hẹp':blast?'Cough|Ho':blocked?'No airflow|Không có khí qua':breathing?t<12?'Inhaling|Hít vào':'Exhaling|Thở ra':'Paused|Tạm ngừng',blocked?R:breathing?B:G)
+if(blocked)status(1,'Laryngeal inlet|Cửa thanh quản','Blocked|Bị bít kín',R);else status(1,'Glottis|Thanh môn',sw?'Closed|Đóng':gl>.01?'Moving|Đang chuyển':'Open|Mở',sw?G:M)
+status(2,'Upper sphincter|Cơ thắt thực quản trên',open>.95?'Open|Mở':open>.01?'Moving|Đang chuyển':'Closed|Đóng',open>.95?M:G)
+for(let j=0;j<2;j++){let L=[]
+for(let v of tr((blocked?emergency:(risk?danger:notes)[i])[j]).replace('</small>','').split('<small>')){let rows=[''];c.font='bold 17px Arial';for(let word of v.split(' ')){if(c.measureText(rows.at(-1)+' '+word).width>554)rows.push('');rows[rows.length-1]+=' '+word}L.push(...rows)}
+L.forEach((v,k)=>txt(v,298,403+j*94+(k-(L.length-1)/2)*21,17,blocked&&j?G:j?W:M))}
+c.restore()}
+const PINK='#ffadb3'
+
+function ui(){
+$('name').innerHTML=tr('Swallowing|Nuốt qua họng')
+function group(id,arr,n,cb){$(id).innerHTML=arr.map((s,j)=>'<button class="'+(j===n?'on':'')+'">'+tr(s)+'</button>').join('');[...$(id).children].forEach((b,j)=>b.onclick=()=>{cb(j);ui()})}
+group('lang',['EN · VI','EN','VI'],l,j=>l=j)
+group('cases',['Normal|Nuốt thường','Partial · Cough|Tắc một phần · Ho','Complete|Tắc hoàn toàn'],risk,j=>{risk=j;t=0;run=true;hold=false})
+$('seek').max=risk===2?30:42
+group('tabs',risk===2?[...risks.slice(0,4),'Blocked|Tắc hoàn toàn']:risk?risks:stages,Math.min(6,Math.floor(t/6)),j=>{t=j*6;run=true;hold=false})
+$('play').textContent=run?l===1?'Ⅱ Pause':'Ⅱ Dừng':l===1?'▶ Play':'▶ Phát'
+$('big').textContent=big?l===1?'Study':'Học tập':l===1?'Present':'Trình chiếu'
+$('hold').textContent=l===1?'Loop stage':'Lặp pha';$('hold').className=hold?'on':''
+draw()}
+for(let i=1;i<=8;i++)$('speed').add(new Option(i/4+'×',i/4,i===4,i===4))
+$('play').onclick=()=>{if(risk&&t>=(risk===2?29.998:41.998))t=0;run=!run;ui()}
+$('reset').onclick=()=>{run=true;t=0;hold=false;ui()}
+$('hold').onclick=()=>{hold=!hold;ui()}
+$('seek').oninput=e=>{t=Math.min(risk===2?29.999:41.999,+e.target.value);run=false;ui()}
+$('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.().catch(()=>$('full').textContent='F11')
+$('big').onclick=()=>{big=!big;document.body.classList.toggle('big',big);ui()}
+function resize(){let m=innerWidth<=760;cv.width=m?1200:2400;cv.height=m?2220:1100;cv.style.objectFit='contain';draw()}
+function frame(ms){let a=Math.floor(t/6);if(run){let dt=Math.min(.08,(ms-last)/1000)* +$('speed').value;t+=dt;if(hold&&t>=6*(a+1))t-=6;if(risk&&t>=(risk===2?30:42)){t=risk===2?29.999:41.999;run=false;ui()}else t%=42;if(Math.floor(t/6)!==a)ui();else draw()}last=ms;$('seek').value=t;$('sec').textContent=t.toFixed(1)+(risk===2?' / 30 s':' / 42 s');requestAnimationFrame(frame)}
+window.onresize=resize;resize();ui();requestAnimationFrame(frame)
+</script></html>
